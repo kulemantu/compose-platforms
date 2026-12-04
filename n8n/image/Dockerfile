@@ -8,7 +8,7 @@
 # loudly, instead of the container crash-looping in production.
 #
 # To upgrade: change the tag and digest, and the image: tag in docker-compose.yml.
-FROM n8nio/n8n:2.46.6@sha256:8602f5dfacbe2c931eeafd010de0e68182310e9f309921e780ab69182e92b3ae
+FROM n8nio/n8n:2.50.6@sha256:ef1beab04097e3200cc9a595b23ae98aa8922da6b1ee63908482eaae139ab0df
 
 USER root
 RUN set -- /usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@*/node_modules/axios \
